@@ -1,9 +1,9 @@
-## METODOLOGIA:
+## METODOLOGIA
 Como metodología para la elicitación de requisitos, se estuvo implementado las historias de usuario y/o casos de uso.
 Para este proceso participó Valeria Cardona, una de las integrantes del equipo.
 Esto fue realizado el día 31 de julio teniendo en cuenta, y como base, el documento compartido por el profesor con todas las indicaciones sobre el proyecto.
 
-## REQUISITOS FUNCIONALES:
+## REQUISITOS FUNCIONALES
 **- RF1:** El sistema debe de enviar recordatorios automáticos a los pacientes con enfermedades crónicas sobre sus próximos controles, usando canales como WhatsApp o llamadas telefónicas, con al menos 3 días de anticipación.
 
 **- RF2:** El sistema debe permitir a los pacientes confirmar o cancelar la asistencia a sus controles programados mediante un enlace o respuesta directa a WhatsApp o llamada autorizada.
