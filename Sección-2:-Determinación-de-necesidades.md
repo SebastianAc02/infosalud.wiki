@@ -4,6 +4,8 @@
 Como metodología para la elicitación de requisitos, se estuvo implementado las historias de usuario y/o casos de uso.
 Para este proceso participó Valeria Cardona, una de las integrantes del equipo.
 Esto fue realizado el día 31 de julio teniendo en cuenta, y como base, el documento compartido por el profesor con todas las indicaciones sobre el proyecto.
+<img width="959" height="539" alt="1" src="https://github.com/user-attachments/assets/8f49f9d8-03e7-4970-be8f-5fdc457e15e2" />
+
 
 ## Requisitos funcionales
 **- RF1:** El sistema debe de enviar recordatorios automáticos a los pacientes con enfermedades crónicas sobre sus próximos controles, usando canales como WhatsApp o llamadas telefónicas, con al menos 3 días de anticipación.
@@ -23,8 +25,14 @@ Esto fue realizado el día 31 de julio teniendo en cuenta, y como base, el docum
 
 Después de una busqueda, algunos de los antecedentes que se lograron encontrar con funcionalidades similares a lo que buscamos implementar son: 
 * [ToTempo](https://tuotempo.com/powered-by-tuotempo?utm_source=chatgpt.com)
+<img width="959" height="539" alt="TUOTEMPO" src="https://github.com/user-attachments/assets/f0d4e699-8e06-4efd-8d74-3f533ff3d26a" />
+
 * [Vivifyhealth](https://www.vivifyhealth.com/)
+<img width="959" height="539" alt="VIVIFU" src="https://github.com/user-attachments/assets/1367ddeb-faf6-45b4-94d3-ef7ac58da0a5" />
+
 * [ChronicalCareIQ](https://www.chroniccareiq.com/)
+<img width="959" height="539" alt="chronical" src="https://github.com/user-attachments/assets/83cd3466-652d-416c-8219-9b5cfdb86c2b" />
+
 
 ### Factores diferenciadores:
 - _InfoSalud_ esta diseñada para uso exclusivo de la IPS que solicita el sistema, por lo que tendrá un aspecto mas personalizado y enfocado a las necesidades de esta.
