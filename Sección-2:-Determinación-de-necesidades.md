@@ -1,1 +1,19 @@
+# REQUISITOS FUNCIONALES
 
+## METODOLOGIA
+Como metodología para la elicitación de requisitos, se estuvo implementado las historias de usuario y/o casos de uso.
+Para este proceso participó Valeria Cardona, una de las integrantes del equipo.
+Esto fue realizado el día 31 de julio teniendo en cuenta, y como base, el documento compartido por el profesor con todas las indicaciones sobre el proyecto.
+
+## REQUISITOS FUNCIONALES
+**- RF1:** El sistema debe de enviar recordatorios automáticos a los pacientes con enfermedades crónicas sobre sus próximos controles, usando canales como WhatsApp o llamadas telefónicas, con al menos 3 días de anticipación.
+
+**- RF2:** El sistema debe permitir a los pacientes confirmar o cancelar la asistencia a sus controles programados mediante un enlace o respuesta directa a WhatsApp o llamada autorizada.
+
+**- RF3:** El sistema debe permitir a los médicos y auxiliares de enfermería registrar signos de alertas (como síntomas reportados, signos vitales anormales o incumplimiento de tratamiento) entre consultas, para generar una alerta temprana en el historial de seguimiento del paciente.
+
+**- RF4:** El sistema debe de permitir al personal visualizar una agenda consolidada de paciente crónicos con fechas de ultimo control, próxima cita y estado de seguimiento (si esta confirmado, pendiente, ausente, alerta).
+
+**- RF5:** El sistema debe generar reportes mensuales sobre asistencia a controles, citas perdidas y alertas registradas, desglosadas por sedes y condición de los pacientes.
+
+**- RF6:** El sistema debe mostrar una ficha resumen por paciente con: controles anteriores, signos de alerta registrados, cumplimiento de asistencia y contacto preferido.
