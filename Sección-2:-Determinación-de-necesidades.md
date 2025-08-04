@@ -27,9 +27,9 @@ Después de una busqueda, algunos de los antecedentes que se lograron encontrar 
 * [ChronicalCareIQ](https://www.chroniccareiq.com/)
 
 ### Factores diferenciadores:
-- _InfoSalud _esta diseñada para uso exclusivo de la IPS que solicita el sistema, por lo que tendrá un aspecto mas personalizado y enfocado a las necesidades de esta.
-- _InfoSalud _trabajara con un sistema de notificación con WhatsApp y llamada autorizadas como sus principales canales de servicio.
-- _InfoSalud _será una plataforma mucho mas amigable con los clientes y usuarios ya que somos consientes de que esta será implementada por personas con bajo nivel de alfabetización con la tecnología.
-- _InfoSalud _va a contar con una agenda básica y sistema de alertas personalizados.
+- _InfoSalud_ esta diseñada para uso exclusivo de la IPS que solicita el sistema, por lo que tendrá un aspecto mas personalizado y enfocado a las necesidades de esta.
+- _InfoSalud_ trabajara con un sistema de notificación con WhatsApp y llamada autorizadas como sus principales canales de servicio.
+- _InfoSalud_ será una plataforma mucho mas amigable con los clientes y usuarios ya que somos consientes de que esta será implementada por personas con bajo nivel de alfabetización con la tecnología.
+- _InfoSalud_ va a contar con una agenda básica y sistema de alertas personalizados.
 
 
