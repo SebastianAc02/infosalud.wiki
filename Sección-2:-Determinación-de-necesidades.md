@@ -22,17 +22,21 @@ Esto fue realizado el día 31 de julio teniendo en cuenta, y como base, el docum
 **- RF6:** El sistema debe mostrar una ficha resumen por paciente con: controles anteriores, signos de alerta registrados, cumplimiento de asistencia y contacto preferido.
 
 
+
 # DETERMINACIÓN DE ANTECEDENTES
 
 Después de una busqueda, algunos de los antecedentes que se lograron encontrar con funcionalidades similares a lo que buscamos implementar son: 
 * [ToTempo](https://tuotempo.com/powered-by-tuotempo?utm_source=chatgpt.com)
 <img width="959" height="539" alt="TUOTEMPO" src="https://github.com/user-attachments/assets/f0d4e699-8e06-4efd-8d74-3f533ff3d26a" />
 
+
 * [Vivifyhealth](https://www.vivifyhealth.com/)
 <img width="959" height="539" alt="VIVIFU" src="https://github.com/user-attachments/assets/1367ddeb-faf6-45b4-94d3-ef7ac58da0a5" />
 
+
 * [ChronicalCareIQ](https://www.chroniccareiq.com/)
 <img width="959" height="539" alt="chronical" src="https://github.com/user-attachments/assets/83cd3466-652d-416c-8219-9b5cfdb86c2b" />
+
 
 
 ### Factores diferenciadores
