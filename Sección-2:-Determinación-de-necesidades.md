@@ -19,7 +19,7 @@ Esto fue realizado el día 31 de julio teniendo en cuenta, y como base, el docum
 **- RF6:** El sistema debe mostrar una ficha resumen por paciente con: controles anteriores, signos de alerta registrados, cumplimiento de asistencia y contacto preferido.
 
 
-# DETERMINACION DE ANTECEDENTES
+# DETERMINACIÓN DE ANTECEDENTES
 
 Después de una busqueda, algunos de los antecedentes que se lograron encontrar con funcionalidades similares a lo que buscamos implementar son: 
 * [ToTempo](https://tuotempo.com/powered-by-tuotempo?utm_source=chatgpt.com)
