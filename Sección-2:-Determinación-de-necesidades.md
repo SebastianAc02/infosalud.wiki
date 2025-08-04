@@ -17,3 +17,19 @@ Esto fue realizado el día 31 de julio teniendo en cuenta, y como base, el docum
 **- RF5:** El sistema debe generar reportes mensuales sobre asistencia a controles, citas perdidas y alertas registradas, desglosadas por sedes y condición de los pacientes.
 
 **- RF6:** El sistema debe mostrar una ficha resumen por paciente con: controles anteriores, signos de alerta registrados, cumplimiento de asistencia y contacto preferido.
+
+
+# DETERMINACION DE ANTECEDENTES
+
+Después de una busqueda, algunos de los antecedentes que se lograron encontrar con funcionalidades similares a lo que buscamos implementar son: 
+* [ToTempo](https://tuotempo.com/powered-by-tuotempo?utm_source=chatgpt.com)
+* [Vivifyhealth](https://www.vivifyhealth.com/)
+* [ChronicalCareIQ](https://www.chroniccareiq.com/)
+
+### Factores diferenciadores:
+- _InfoSalud _esta diseñada para uso exclusivo de la IPS que solicita el sistema, por lo que tendrá un aspecto mas personalizado y enfocado a las necesidades de esta.
+- _InfoSalud _trabajara con un sistema de notificación con WhatsApp y llamada autorizadas como sus principales canales de servicio.
+- _InfoSalud _será una plataforma mucho mas amigable con los clientes y usuarios ya que somos consientes de que esta será implementada por personas con bajo nivel de alfabetización con la tecnología.
+- _InfoSalud _va a contar con una agenda básica y sistema de alertas personalizados.
+
+
