@@ -24,7 +24,7 @@ Esto fue realizado el día 31 de julio teniendo en cuenta, y como base, el docum
 
 
 # DETERMINACIÓN DE ANTECEDENTES
-
+### Antecedentes
 Después de una busqueda, algunos de los antecedentes que se lograron encontrar con funcionalidades similares a lo que buscamos implementar son: 
 * [ToTempo](https://tuotempo.com/powered-by-tuotempo?utm_source=chatgpt.com)
 <img width="959" height="539" alt="TUOTEMPO" src="https://github.com/user-attachments/assets/f0d4e699-8e06-4efd-8d74-3f533ff3d26a" />
