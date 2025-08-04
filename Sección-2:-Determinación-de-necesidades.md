@@ -4,6 +4,7 @@
 Como metodología para la elicitación de requisitos, se estuvo implementado las historias de usuario y/o casos de uso.
 Para este proceso participó Valeria Cardona, una de las integrantes del equipo.
 Esto fue realizado el día 31 de julio teniendo en cuenta, y como base, el documento compartido por el profesor con todas las indicaciones sobre el proyecto.
+
 <img width="959" height="539" alt="1" src="https://github.com/user-attachments/assets/8f49f9d8-03e7-4970-be8f-5fdc457e15e2" />
 
 
@@ -34,7 +35,7 @@ Después de una busqueda, algunos de los antecedentes que se lograron encontrar 
 <img width="959" height="539" alt="chronical" src="https://github.com/user-attachments/assets/83cd3466-652d-416c-8219-9b5cfdb86c2b" />
 
 
-### Factores diferenciadores:
+### Factores diferenciadores
 - _InfoSalud_ esta diseñada para uso exclusivo de la IPS que solicita el sistema, por lo que tendrá un aspecto mas personalizado y enfocado a las necesidades de esta.
 - _InfoSalud_ trabajara con un sistema de notificación con WhatsApp y llamada autorizadas como sus principales canales de servicio.
 - _InfoSalud_ será una plataforma mucho mas amigable con los clientes y usuarios ya que somos consientes de que esta será implementada por personas con bajo nivel de alfabetización con la tecnología.
