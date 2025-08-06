@@ -1,1 +1,1 @@
-Welcome to the infosalud wiki!
+Welcome to the InfoSalud wiki!
