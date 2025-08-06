@@ -79,7 +79,7 @@ InfoSalud busca mejorar la adherencia al tratamiento, prevenir complicaciones y 
 - Base de datos externa (PostgreSQL, MySQL, etc.).
 
 ### Diagrama de conexto
-<img width="1045" height="748" alt="image" src="https://github.com/user-attachments/assets/9e28edd2-7841-4a5c-80ce-8a498cf45016" />
+<img width="1045" height="740" alt="image" src="https://github.com/user-attachments/assets/9e28edd2-7841-4a5c-80ce-8a498cf45016" />
 
 ---
 
