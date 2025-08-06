@@ -58,6 +58,10 @@ InfoSalud busca mejorar la adherencia al tratamiento, prevenir complicaciones y 
   - Monitorean indicadores de atención crónica y alertas globales.  
   - Acceden a dashboards y reportes por sede/paciente.
 
+- **Auxiliares de enfermería**  
+  - Realizan visitas domiciliarias o llamadas de seguimiento.  
+  - Registran signos vitales y síntomas en una interfaz móvil responsiva.
+
 - **Personal administrativo**  
   - Apoyan en la programación de citas y confirmaciones.  
   - Acceso limitado al sistema.
@@ -73,7 +77,9 @@ InfoSalud busca mejorar la adherencia al tratamiento, prevenir complicaciones y 
 
 #### **Software:**
 - Sistema de historia clínica (no se modifica ni se integra).
-- Plataforma web InfoSalud (acceso por navegador).
+- Plataforma web InfoSalud (acceso por navegador)
+  - Backend: FastAPI.
+  - Frontend: REACT, NextJs.
 - API de WhatsApp Business o Twilio para comunicación.
 - Sistema de llamadas automáticas (DTMF).
 - Base de datos externa (PostgreSQL, MySQL, etc.).
@@ -111,6 +117,14 @@ InfoSalud busca mejorar la adherencia al tratamiento, prevenir complicaciones y 
   - Alertas generadas.  
 - Filtra casos críticos y toma decisiones operativas.
 
+### Auxiliar de enfermería
+
+- Inicia sesión en la plataforma móvil.
+- Consulta su lista de pacientes asignados.
+- Registra signos vitales y síntomas (visita o llamada).
+- El sistema analiza los datos y emite alertas si detecta riesgo.
+- Las alertas se notifican al médico tratante.
+
 ---
 
 ## 5. Glosario de términos
@@ -127,6 +141,7 @@ InfoSalud busca mejorar la adherencia al tratamiento, prevenir complicaciones y 
 | **Interfaz móvil**               | Versión optimizada para tabletas o celulares, usada por auxiliares.       |
 | **Panel de control médico**      | Vista web para médicos que muestra reportes y alertas clínicas.           |
 | **Cita de control**              | Consulta médica programada para seguimiento de enfermedades crónicas.     |
+| Auxiliar de enfermería           | Profesional de apoyo que realiza visitas o llamadas a pacientes crónicos. |
 | **Tasa de adherencia**           | Porcentaje de pacientes que asisten puntualmente a sus controles.         |
 | **WhatsApp API**                 | Herramienta para enviar mensajes automáticos desde InfoSalud por WhatsApp. |
 | **Sistema de llamadas automáticas** | Servicio de llamadas pregrabadas o interactivas para contacto con pacientes. |
