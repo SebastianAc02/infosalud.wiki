@@ -22,6 +22,8 @@ Proponemos el desarrollo de **InfoSalud**, una solución tecnológica externa, m
 
 - **Panel de seguimiento clínico**: Plataforma web para médicos y coordinadores, que consolida información clave de seguimiento (asistencia a controles, alertas por síntomas autorreportados, historial de contacto), permitiendo una visión longitudinal del paciente sin modificar la historia clínica oficial. A partir de esta información, se facilitaría el aprobar los tratamientos designados al paciente en cuestión.
 
+- ** Herramienta para auxiliares de enfermería**: Interfaz sencilla para el registro de visitas domiciliarias o llamadas telefónicas, con detección automatizada de posibles signos de descompensación y generación de alertas tempranas al equipo médico.
+
 InfoSalud busca mejorar la adherencia al tratamiento, prevenir complicaciones y fortalecer la atención centrada en el paciente. Todo esto sin requerir una reestructuración de la infraestructura digital existente, lo que lo hace viable, escalable y efectivo para IPS con recursos limitados y alta carga operativa.
 
 ---
