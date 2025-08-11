@@ -1,12 +1,13 @@
 #Sección 3: User Story Mapping y Backlog del Producto 
 
-##Story Mapping
+##Story Mapping:
+
 ![User Story Mapping for Product Teams (5)](https://github.com/user-attachments/assets/7a959873-3ace-44df-a989-0ac9fdbfa8a9)
 
-##Backlog
+##Backlog:
 [Backlog](https://github.com/users/SebastianAc02/projects/2)
 
-##Sprint 1 Planning 
+##Sprint 1 Planning: 
 ###Historias de usuario asignadas para el Sprint 1: 
 
 1. Registrar pacientes crónicos
@@ -27,6 +28,7 @@ Estimación de esfuerzo: 3
 Responsable: Auxiliar de enfermería
 
 
+
 2. Actualizar datos de contacto del paciente
 Historia:
 Como auxiliar de enfermería, quiero poder actualizar los datos de contacto del paciente.
@@ -44,6 +46,7 @@ Estimación de esfuerzo: 2
 Responsable: Auxiliar de enfermería
 
 
+
 3. Validar afiliación del paciente
 Historia:
 Como auxiliar de enfermería, quiero validar la afiliación del paciente antes de registrarlo.
@@ -58,6 +61,7 @@ Criterios de aceptación:
 - Se notifica al usuario si hay error o inactividad.
 Estimación de esfuerzo: 3
 Responsable: Auxiliar de enfermería
+
 
 
 4. Registrar diagnóstico y plan de tratamiento
@@ -77,6 +81,7 @@ Estimación de esfuerzo: 4
 Responsable: Médico
 
 
+
 5. Programar recordatorios automáticos
 Historia:
 Como coordinador, quiero programar recordatorios automáticos para mejorar la asistencia a los controles.
@@ -92,6 +97,7 @@ Criterios de aceptación:
 - Se puede revisar el historial de recordatorios enviados.
 Estimación de esfuerzo: 4
 Responsable: Coordinador
+
 
 
 6. Enviar mensaje por WhatsApp (3 días antes)
@@ -110,6 +116,8 @@ Criterios de aceptación:
 Estimación de esfuerzo: 3
 Responsable: Administrador
 
+
+
 7. Enviar segundo recordatorio (1 día antes)
 Historia:
 Como administrador, quiero enviar un segundo recordatorio un día antes de la cita.
@@ -124,6 +132,7 @@ Criterios de aceptación:
 - Se refleja en el panel del coordinador.
 Estimación de esfuerzo: 2
 Responsable: Administrador
+
 
 
 8. Llamar a pacientes sin WhatsApp
