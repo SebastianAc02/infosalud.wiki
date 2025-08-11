@@ -1,14 +1,14 @@
-#Sección 3: User Story Mapping y Backlog del Producto 
+# Sección 3: User Story Mapping y Backlog del Producto 
 
-##Story Mapping:
+## Story Mapping:
 
 ![User Story Mapping for Product Teams (5)](https://github.com/user-attachments/assets/7a959873-3ace-44df-a989-0ac9fdbfa8a9)
 
-##Backlog:
+## Backlog:
 [Backlog](https://github.com/users/SebastianAc02/projects/2)
 
-##Sprint 1 Planning: 
-###Historias de usuario asignadas para el Sprint 1: 
+## Sprint 1 Planning: 
+### Historias de usuario asignadas para el Sprint 1: 
 
 1. Registrar pacientes crónicos
 HU:
