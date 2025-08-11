@@ -28,7 +28,7 @@ Criterios de aceptación:
 Estimación de esfuerzo: 3
 Responsable: Auxiliar de enfermería
 
-## --------------------------------------------------------------------------------------------------------------
+## --------------------------------------------------------------------------------------------
 
 2. Actualizar datos de contacto del paciente
 Historia:
@@ -46,7 +46,7 @@ Criterios de aceptación:
 Estimación de esfuerzo: 2
 Responsable: Auxiliar de enfermería
 
-## --------------------------------------------------------------------------------------------------------------
+## --------------------------------------------------------------------------------------------
 
 3. Validar afiliación del paciente
 Historia:
@@ -63,7 +63,7 @@ Criterios de aceptación:
 Estimación de esfuerzo: 3
 Responsable: Auxiliar de enfermería
 
-## --------------------------------------------------------------------------------------------------------------
+## --------------------------------------------------------------------------------------------
 
 4. Registrar diagnóstico y plan de tratamiento
 Historia:
@@ -81,7 +81,7 @@ Criterios de aceptación:
 Estimación de esfuerzo: 4
 Responsable: Médico
 
-## --------------------------------------------------------------------------------------------------------------
+## --------------------------------------------------------------------------------------------
 
 5. Programar recordatorios automáticos
 Historia:
@@ -99,7 +99,7 @@ Criterios de aceptación:
 Estimación de esfuerzo: 4
 Responsable: Coordinador
 
-## --------------------------------------------------------------------------------------------------------------
+## --------------------------------------------------------------------------------------------
 
 6. Enviar mensaje por WhatsApp (3 días antes)
 Historia:
@@ -117,7 +117,7 @@ Criterios de aceptación:
 Estimación de esfuerzo: 3
 Responsable: Administrador
 
-## --------------------------------------------------------------------------------------------------------------
+## --------------------------------------------------------------------------------------------
 
 7. Enviar segundo recordatorio (1 día antes)
 Historia:
@@ -134,7 +134,7 @@ Criterios de aceptación:
 Estimación de esfuerzo: 2
 Responsable: Administrador
 
-## --------------------------------------------------------------------------------------------------------------
+## --------------------------------------------------------------------------------------------
 
 8. Llamar a pacientes sin WhatsApp
 Historia:
