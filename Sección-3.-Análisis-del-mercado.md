@@ -1,6 +1,6 @@
-## Investigación de mercado
+# Investigación de mercado
 
-# 1. Prevalencia de enfermedades crónicas en Colombia
+##  1. Prevalencia de enfermedades crónicas en Colombia
 - Según datos del sitio Cuenta de Alto Costo, en 2023 se reportaron 5.649.061 personas con hipertensión arterial y 1.985.718 con diabetes mellitus dentro del sistema de aseguramiento colombiano. 
 https://cuentadealtocosto.org/enfermedades-de-alto-costo/erc
 
@@ -11,7 +11,7 @@ https://revistahospitalaria.org/cifras-del-sector/situacion-de-la-enfermedad-ren
 https://anmdecolombia.org.co/terapia-medica-nutricional-en-enfermedad-pulmonar-obstructiva-cronica-academicos-patricia-savino-y-alejandro-casas
 
 
-# 2. Pérdidas por inasistencia a citas médicas
+##  2. Pérdidas por inasistencia a citas médicas
 - En 2018, se registraron 361.613 citas médicas no asistidas en Colombia, lo que equivale al 12,3 % de las programadas.
 https://ve.scielo.org/pdf/minerva/v5n14/2697-3650-minerva-5-14-52.pdf
 
@@ -19,7 +19,7 @@ https://ve.scielo.org/pdf/minerva/v5n14/2697-3650-minerva-5-14-52.pdf
 https://ve.scielo.org/pdf/minerva/v5n14/2697-3650-minerva-5-14-52.pdf
 https://www.redalyc.org/journal/280/28068276013/html
 
-# 3. Impacto de la baja adherencia en enfermedades crónicas
+##  3. Impacto de la baja adherencia en enfermedades crónicas
 - La no adherencia a tratamientos para enfermedades crónicas genera un aumento en complicaciones, hospitalizaciones y costos para el sistema de salud pública. 
 https://repository.universidadean.edu.co/server/api/core/bitstreams/17c2c1b5-ded4-4d25-9a9c-01aa3b868983/content
 
@@ -27,4 +27,4 @@ https://repository.universidadean.edu.co/server/api/core/bitstreams/17c2c1b5-ded
 https://pdfs.semanticscholar.org/8465/560d9fedb619bd730fc47ccd5a5d0c53398f.pdf
 
 
-## Segmentación del Mercado
+# Segmentación del Mercado
