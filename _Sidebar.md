@@ -10,4 +10,4 @@
 **Sprint 1**
 * [Sección 1: Resumen ejecutivo](https://github.com/SebastianAc02/infosalud/wiki/Sección-1.-Resumen-Ejecutivo)
 * [Sección 3: Análisis del mercado](https://github.com/SebastianAc02/infosalud/wiki/Sección-3.-Análisis-del-mercado)
-* [Sección 4: Producto o servicio ](https://github.com/SebastianAc02/infosalud/wiki/Sección-4.-Producto o servicio)
+* [Sección 4: Producto o servicio](https://github.com/SebastianAc02/infosalud/wiki/Sección-4.-Producto o servicio)
