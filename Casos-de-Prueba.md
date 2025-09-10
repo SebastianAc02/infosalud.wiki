@@ -11,6 +11,6 @@
 | **HU7** | Ver estado y seguimiento de los pacientes | CA-02: Visualizar información específica | CP-08 | Verificar que para cada paciente se puede visualizar: Última cita realizada, próxima cita programada, diagnóstico registrado, estado de adherencia al tratamiento y alertas clínicas recientes | Ingresar a la vista del paciente | Se muestra los datos requeridos para cada paciente | Falló parcialmente | BUG-01 |
 | **HU7** | Ver estado y seguimiento de los pacientes | CA-03: Filtrar información | CP-09 | Se puede filtrar la información por diagnóstico, nivel de riesgo o estado de seguimiento | 1. Ingresar al listado de pacientes. 2. Filtrar según alguno de los campos mencionados | Se muestra los pacientes asociados al filtro seleccionado |  |  |
 | **HU7** | Ver estado y seguimiento de los pacientes | CA-04: Actualizar panel | CP-10 | Al ingresar un nuevo registro, el panel se actualizará en tempo real  | 1. Ingresar nuevo registro. 2. Visualizar el listado de pacientes | Panel actualizado con los nuevos registros |  |  |
+| **HU7** | Ver estado y seguimiento de los pacientes | CA-05: Acceder al detalle | CP-11 | Al ingresar al panel con el usuario de médico, se permitirá acceder al detalle de cada paciente asignado | 1. Ingresar al panel. 2. Seleccionar paciente. 3. Visualizar el detalle del paciente |  |  |  |
 | **HU7** | Ver estado y seguimiento de los pacientes |  |  |  | |  |  |  |
-| **HU7** | Ver estado y seguimiento de los pacientes |  |  |  | |  |  |  |
-| **HU-0X** |  |  |  |  | |  |  |  |
+| **HU18** |  |  |  |  | |  |  |  |
