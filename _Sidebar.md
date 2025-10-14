@@ -17,3 +17,4 @@
 
 **Sprint 2**
 * [Sección 6: Estrategia de marketing y ventas](https://github.com/SebastianAc02/infosalud/wiki/Secci%C3%B3n-6:-Estrategia-de-marketing-y-ventas)
+* [Sección 7: Finanzas](https://github.com/SebastianAc02/infosalud/wiki/Secci%C3%B3n-7:-Finanzas)
