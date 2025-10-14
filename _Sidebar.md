@@ -14,3 +14,6 @@
 * [Sección 4: Producto o servicio](https://github.com/SebastianAc02/infosalud/wiki/Sección-4.-producto-o-servicio)
 * [Sección 5: Implementación](https://github.com/SebastianAc02/infosalud/wiki/Sección-5.-Implementación)
 * [Casos de Prueba](https://github.com/SebastianAc02/infosalud/wiki/Casos-de-Prueba)
+
+**Sprint 2**
+* [Sección 6: Estrategia de marketing y ventas](https://github.com/SebastianAc02/infosalud/wiki/Secci%C3%B3n-6:-Estrategia-de-marketing-y-ventas)
