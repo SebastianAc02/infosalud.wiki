@@ -289,7 +289,7 @@ Proyección ingresos vs Egresos - Año 1 (Millones COP)
 
 ---
 
-## Estado de resultados proyectado (Año 1)
+## Estado de resultados proyectado (año 1)
 
 | Concepto | Valor (COP) | % Ingresos |
 |----------|-------------|------------|
