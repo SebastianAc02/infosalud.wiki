@@ -11,7 +11,7 @@
 ## Entregables
 - Mensajería de prueba operativa y visible en el panel de historial.
 
-## Criterios (DOR/DOD)
+## Criterios
 - DOR: cuenta/sandbox y plantillas aprobadas.
 - DOD: reintentos + auditoría; errores visibles en UI.
 
