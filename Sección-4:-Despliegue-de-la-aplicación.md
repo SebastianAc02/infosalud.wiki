@@ -1,1 +1,1 @@
-# Sección 4: Despliegue de la aplicación
+# Despliegue de la aplicación
