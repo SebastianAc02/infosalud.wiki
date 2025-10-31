@@ -12,7 +12,7 @@
 ## Entregables
 - Jobs simulados ejecutan y persisten estado; UI de reglas funcional.
 
-## Criterios (DOR/DOD)
+## Criterios
 - DOR: canales priorizados (WhatsApp/llamada).
 - DOD: job corre en entorno dev, registra auditoría de intentos.
 
