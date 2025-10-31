@@ -23,5 +23,7 @@
 * [Sección 1: Esquema del Plan de Negocio actualizado](https://github.com/SebastianAc02/infosalud/wiki/Sección-1:-Esquema-del-Plan-de-Negocio-actualizado)
 * [Sección 2: Resultados Pruebas de Usabilidad](https://github.com/SebastianAc02/infosalud/wiki/Sección-2:-Resultados-Pruebas-de-Usabilidad)
 * [Sección 3: Manual de Usuario](https://github.com/SebastianAc02/infosalud/wiki/Sección-3:-Manual-de-Usuario)
+* [Sección 4: Despliegue de la Aplicación](https://github.com/SebastianAc02/infosalud/wiki/Sección-4:-Despliegue-de-la-aplicación)
 
 **Weeklys**
+* 
