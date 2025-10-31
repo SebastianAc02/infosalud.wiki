@@ -18,3 +18,10 @@
 **Sprint 2**
 * [Sección 6: Estrategia de marketing y ventas](https://github.com/SebastianAc02/infosalud/wiki/Secci%C3%B3n-6:-Estrategia-de-marketing-y-ventas)
 * [Sección 7: Finanzas](https://github.com/SebastianAc02/infosalud/wiki/Secci%C3%B3n-7:-Finanzas)
+
+**Sprint 3**
+* [Sección 1: Esquema del Plan de Negocio actualizado](https://github.com/SebastianAc02/infosalud/wiki/Sección-1:-Esquema-del-Plan-de-Negocio-actualizado)
+* [Sección 2: Resultados Pruebas de Usabilidad](https://github.com/SebastianAc02/infosalud/wiki/Sección-2:-Resultados-Pruebas-de-Usabilidad)
+* [Sección 3: Manual de Usuario](https://github.com/SebastianAc02/infosalud/wiki/Sección-3:-Manual-de-Usuario)
+
+**Weeklys**
