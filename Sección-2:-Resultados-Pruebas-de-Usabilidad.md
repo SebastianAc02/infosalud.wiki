@@ -75,4 +75,3 @@ Estas mejoras pueden aplicarse dentro del mismo Sprint antes de despliegue.
 
 La prueba confirma que el sistema **es comprensible y usable por el personal clínico**, logrando completar las tareas con **>90% de éxito** y un **SUS de 78**, lo cual indica que **InfoSalud está listo para despliegue**, sujeto a correcciones puntuales de filtros y claridad de etiquetas.
 
-**Estado de decisión:** ✅ **GO con ajustes menores**
