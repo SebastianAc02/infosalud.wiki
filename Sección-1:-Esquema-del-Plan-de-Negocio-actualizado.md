@@ -113,6 +113,3 @@ La evaluación técnica, operativa y financiera demuestra que **InfoSalud es via
 - **Técnicamente**, la arquitectura es escalable, segura y modular.
 - **Operativamente**, el flujo se adapta a los roles reales de la IPS.
 - **Económicamente**, el modelo permite sostenibilidad y crecimiento progresivo.
-
-👉 Se recomienda proceder a expansión progresiva después del piloto controlado.
-
