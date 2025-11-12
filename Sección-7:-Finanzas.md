@@ -66,7 +66,7 @@
 
 Costos que se mantienen independientes del número de clientes IPS o pacientes bajo seguimiento.
 
-| Rubro | Valor ensual (COP) | Observaciones |
+| Rubro | Valor mensual (COP) | Observaciones |
 |-------|---------------------|---------------|
 | **Personal Operativo** | | |
 | Gerente general | $6.000.000 | Tiempo completo |
@@ -110,6 +110,9 @@ Costos asociados directamente a la cantidad de IPS clientes y pacientes bajo seg
 | Procesamiento y analytics | $10 | Por paciente/mes | Escalable |
 | **Costo variable mensual por paciente** | **$240** | Por paciente/mes | Total aproximado |
 
+> **Equivalente por paquete de 500 pacientes:**  
+> Costo variable ≈ $240 × 500 = **$120.000/paquete/mes**.
+
 **Ejemplo de cálculo:**
 - IPS con 3.000 pacientes crónicos:
   - Setup inicial: $5.000.000 (una vez)
@@ -121,17 +124,37 @@ Costos asociados directamente a la cantidad de IPS clientes y pacientes bajo seg
 
 ## Primer año de operación
 
-### Tipos de producto/servicio y valor de venta
+### Tipos de producto/servicio y valor de venta (modelo por paquetes)
 
-| Producto o servicio | Valor por unidad o cliente | Descripción |
+InfoSalud comercializa el servicio principalmente **por paquetes de pacientes crónicos**, no por paciente individual. Cada paquete agrupa hasta **500 pacientes crónicos activos**.
+
+| Producto o servicio | Valor por paquete o cliente | Descripción |
 |---------------------|----------------------------|-------------|
-| **Suscripción básica** | $60.000/paciente/año | Incluye: recordatorios, panel médico, alertas, soporte estándar |
-| **Suscripción premium** | $85.000/paciente/año | Incluye: todo lo básico + analítica predictiva + reportes avanzados |
-| **Setup e implementación** | $5.000.000/IPS | Cobro único por nueva IPS |
-| **Capacitación adicional** | $2.000.000/sesión | Talleres especializados post-implementación |
-| **Consultoría personalizada** | $8.000.000/mes | Soporte dedicado 24/7 + analítica personalizada |
+| **Paquete básico (500 pacientes)** | **$30.000.000/año** por paquete (≈ $2.500.000/mes)<br>Equivale a ≈ **$60.000/paciente/año** si el paquete está completo | Incluye: recordatorios automatizados, panel médico, alertas clínicas básicas y soporte estándar. |
+| **Paquete premium (500 pacientes)** | **$42.500.000/año** por paquete (≈ $3.541.667/mes)<br>Equivale a ≈ **$85.000/paciente/año** si el paquete está completo | Incluye: todo lo del paquete básico + analítica predictiva, estratificación de riesgo y reportes avanzados para la IPS. |
+| **Setup e implementación** | **$5.000.000/IPS** | Cobro único por nueva IPS (parametrización, migración inicial y puesta en marcha). |
+| **Capacitación adicional** | **$2.000.000/sesión** | Talleres especializados post-implementación (nuevos usuarios, nuevas sedes, formación avanzada). |
+| **Consultoría personalizada** | **$8.000.000/mes** | Soporte dedicado 24/7, construcción de tableros a la medida y optimización de procesos internos de la IPS. |
 
-**Modelo de ingresos principal:** Suscripción anual por paciente bajo seguimiento.
+**Modelo de ingresos principal:** Licenciamiento anual por **paquetes de 500 pacientes crónicos** bajo seguimiento. Internamente, esto es equivalente a cobrar entre **$60.000 y $85.000/paciente/año**, pero siempre empaquetado comercialmente en bloques de 500 pacientes.
+
+### Escenarios de paquetes según tamaño de IPS (ejemplos)
+
+Suposiciones:
+
+- Precio básico equivalente a **$60.000/paciente/año**  
+- Precio premium equivalente a **$85.000/paciente/año**  
+- Un **paquete = 500 pacientes crónicos activos**
+
+| Escenario (tamaño referencial)     | Pacientes crónicos | Paquetes (500 c/u) | Ingreso anual Básico | Ingreso mensual Básico | Ingreso anual Premium | Ingreso mensual Premium |
+|------------------------------------|--------------------|--------------------|----------------------|------------------------|------------------------|-------------------------|
+| IPS pequeña urbana                 | 1.000              | 2                  | $60.000.000          | ≈ $5,0 M / mes         | $85.000.000            | ≈ $7,1 M / mes          |
+| IPS mediana (1–2 sedes fuertes)    | 5.000              | 10                 | $300.000.000         | ≈ $25,0 M / mes        | $425.000.000           | ≈ $35,4 M / mes         |
+| IPS grande / red pequeña           | 10.000             | 20                 | $600.000.000         | ≈ $50,0 M / mes        | $850.000.000           | ≈ $70,8 M / mes         |
+| Red mediana multi-sede             | 20.000             | 40                 | $1.200.000.000       | ≈ $100,0 M / mes       | $1.700.000.000         | ≈ $141,7 M / mes        |
+| Red grande / regional de crónicos  | 50.000             | 100                | $3.000.000.000       | ≈ $250,0 M / mes       | $4.250.000.000         | ≈ $354,2 M / mes        |
+
+---
 
 ### Proyección del primer año de operación
 
@@ -139,11 +162,11 @@ Costos asociados directamente a la cantidad de IPS clientes y pacientes bajo seg
 - Inicio con IPS piloto: 7.000 pacientes (mes 1)
 - Adquisición progresiva de nuevas IPS
 - Promedio de 3.500 pacientes por IPS nueva
-- 80% suscripción básica, 20% suscripción premium
+- 80% suscripción/uso equivalente a plan básico, 20% a plan premium
 - Tasa de retención: 95%
 
 | Mes | IPS activas | Pacientes totales | Ingresos mensuales | Costos fijos | Costos variables | Egresos totales | Balance mensual | Balance acumulado |
-|-----|-------------|-------------------|--------------------|--------------|--------------------|-----------------|-----------------|-------------------|
+|-----|-------------|-------------------|--------------------|--------------|------------------|-----------------|-----------------|-------------------|
 | 1 | 1 | 7.000 | $35.000.000 | $35.000.000 | $6.680.000 | $41.680.000 | -$6.680.000 | -$6.680.000 |
 | 2 | 1 | 7.000 | $35.000.000 | $35.000.000 | $1.680.000 | $36.680.000 | -$1.680.000 | -$8.360.000 |
 | 3 | 2 | 10.500 | $52.500.000 | $35.000.000 | $7.520.000 | $42.520.000 | $9.980.000 | $1.620.000 |
@@ -159,20 +182,24 @@ Costos asociados directamente a la cantidad de IPS clientes y pacientes bajo seg
 | **TOTAL AÑO 1** | **6** | **24.500** | **$945.000.000** | **$420.000.000** | **$75.360.000** | **$495.360.000** | **$449.640.000** | **$449.640.000** |
 
 **Notas de la proyección:**
-- **Ingresos mensuales:** Calculados como (Pacientes × $5.000/paciente/mes), equivalente a $60.000/año
-- **Costos variables:** Incluyen setup inicial en meses de nueva IPS + costos recurrentes por paciente ($240/paciente/mes)
-- **Meses de setup:** 1, 3, 5, 7, 9, 11 (implementación de nueva IPS)
-- **Margen bruto año 1:** 47,6% ($449.640.000 / $945.000.000)
+- **Ingresos mensuales:** se modelan como  
+  - *(Número de paquetes × $2.500.000/paquete/mes)*, donde cada paquete agrupa 500 pacientes,  
+  - lo cual es **equivalente** a *(Pacientes × $5.000/paciente/mes)* (≈ $60.000/paciente/año) en promedio.
+- **Costos variables:** Incluyen setup inicial en meses de nueva IPS + costos recurrentes por paciente ($240/paciente/mes).
+- **Meses de setup:** 1, 3, 5, 7, 9, 11 (implementación de nueva IPS).
+- **Margen bruto año 1:** 47,6% ($449.640.000 / $945.000.000).
 
 ### Detalle de ingresos y egresos Anuales
 
 **Ingresos totales año 1:**
-- Suscripciones básicas (19.600 pacientes): $588.000.000
-- Suscripciones premium (4.900 pacientes): $208.250.000
-- Setup e implementación (6 IPS): $30.000.000
-- Capacitaciones adicionales: $12.000.000
-- Servicios de consultoría: $106.750.000
-- **Total:** $945.000.000
+- Suscripciones básicas (19.600 pacientes equivalente año): $588.000.000  
+- Suscripciones premium (4.900 pacientes equivalente año): $208.250.000  
+- Setup e implementación (6 IPS): $30.000.000  
+- Capacitaciones adicionales: $12.000.000  
+- Servicios de consultoría: $106.750.000  
+- **Total:** $945.000.000  
+
+*(Las cifras de pacientes equivalentes consideran el momento de entrada de cada IPS y el uso combinado de paquetes básicos y premium durante el año.)*
 
 **Egresos totales año 1:**
 - Costos fijos (12 meses): $420.000.000
@@ -187,35 +214,43 @@ Costos asociados directamente a la cantidad de IPS clientes y pacientes bajo seg
 
 ### Análisis de punto de equilibrio
 
-**Punto de equilibrio operativo mensual:**
+**Punto de equilibrio operativo mensual (en paquetes de 500 pacientes):**
 - Costos fijos mensuales: $35.000.000
-- Ingreso promedio por paciente/mes: $5.000
+- Ingreso promedio por paquete/mes: $2.500.000
 - Costo variable promedio por paciente/mes: $240
-- Margen de contribución por paciente: $4.760
+- Costo variable promedio por paquete/mes (500 pacientes): $240 × 500 = **$120.000**
+- **Margen de contribución por paquete:** $2.500.000 – $120.000 = **$2.380.000/paquete/mes**
 
-**Fórmula:** Punto de equilibrio = Costos fijos / Margen de contribución unitario
+**Fórmula:**  
+Punto de equilibrio (paquetes) = Costos fijos / Margen de contribución por paquete  
 
-**Cálculo:** $35.000.000 / $4.760 = **7.353 pacientes**
+**Cálculo:**  
+$35.000.000 / $2.380.000 ≈ **14,7 paquetes**  
 
-**Interpretación:** InfoSalud alcanza el punto de equilibrio operativo con aproximadamente 7.400 pacientes bajo seguimiento (equivalente a 2 IPS de tamaño medio).
+**Equivalente en pacientes:**  
+14,7 paquetes × 500 ≈ **7.350–7.500 pacientes crónicos**.
+
+**Interpretación:** InfoSalud alcanza el punto de equilibrio operativo con aproximadamente **15 paquetes de 500 pacientes**, es decir, alrededor de **7.500 pacientes bajo seguimiento**, lo que corresponde aproximadamente a **2 IPS de tamaño medio**.
 
 **Punto de equilibrio alcanzado:** Mes 3 del primer año de operación.
 
 ### Gráfica de proyección financiera
 
 ```
+
 Proyección ingresos vs Egresos - Año 1 (Millones COP)
 
 140 |                                              ████ Ingresos
 120 |                                         ████
 100 |                                    ████
- 80 |                               ████
- 60 |                          ████
- 40 |═══════════════════════════════════════════  ---- Egresos
- 20 |     ████                Punto de equilibrio (Mes 3)
-  0 |████ ↓
-    +----+----+----+----+----+----+----+----+----+----+----+----+
-     1   2   3   4   5   6   7   8   9   10  11  12  Meses
+80 |                               ████
+60 |                          ████
+40 |═══════════════════════════════════════════  ---- Egresos
+20 |     ████                Punto de equilibrio (Mes 3)
+0 |████ ↓
++----+----+----+----+----+----+----+----+----+----+----+----+
+1   2   3   4   5   6   7   8   9   10  11  12  Meses
+
 ```
 
 **Balance acumulado año 1:**
@@ -223,7 +258,7 @@ Proyección ingresos vs Egresos - Año 1 (Millones COP)
 - Utilidad operativa año 1: +$449.640.000
 - **Balance final año 1:** +$364.730.000
 
-**ROI (Retorno de Inversión) año 1:** 429,5%
+**ROI (Retorno de Inversión) año 1:** 429,5%  
 - Cálculo: ($449.640.000 / $84.910.000) × 100
 
 ### Proyección trianual resumida
@@ -379,20 +414,20 @@ Proyección ingresos vs Egresos - Año 1 (Millones COP)
 
 **InfoSalud demuestra alta viabilidad económica:**
 
-1. **Punto de equilibrio temprano:** Se alcanza en el mes 3 con solo 2 IPS clientes
-2. **Márgenes saludables:** 47,6% margen bruto, 27,4% margen neto en año 1
-3. **ROI excepcional:** 429,5% de retorno en el primer año
-4. **Flujo de caja positivo:** Desde el trimestre 2, garantizando liquidez operativa
-5. **Baja dependencia de financiación:** 79,3% capital propio, 20,7% financiación externa
-6. **Escalabilidad:** Los márgenes mejoran con el crecimiento (economías de escala)
+1. **Punto de equilibrio temprano:** Se alcanza en el mes 3 con ~15 paquetes de 500 pacientes (≈ 7.500 pacientes, ~2 IPS medianas).
+2. **Márgenes saludables:** 47,6% margen bruto, 27,4% margen neto en año 1.
+3. **ROI excepcional:** 429,5% de retorno en el primer año.
+4. **Flujo de caja positivo:** Desde el trimestre 2, garantizando liquidez operativa.
+5. **Baja dependencia de financiación:** 79,3% capital propio, 20,7% financiación externa.
+6. **Escalabilidad:** Los márgenes mejoran con el crecimiento (economías de escala).
 
 ### Principales fortalezas financieras
 
-- **Modelo SaaS recurrente:** Ingresos predecibles y recurrentes
-- **Bajos costos variables:** Solo 8% de los ingresos, alta escalabilidad
-- **Rápida recuperación de inversión:** Menos de 3 meses
-- **Estructura financiera sólida:** Razón corriente de 5,7 y endeudamiento de 20,4%
-- **Crecimiento sostenible:** Capacidad de autofinanciación para expansión
+- **Modelo SaaS recurrente por paquetes:** Ingresos predecibles y escalables, empaquetados en bloques de 500 pacientes crónicos.
+- **Bajos costos variables:** Solo 8% de los ingresos, alta escalabilidad.
+- **Rápida recuperación de inversión:** Menos de 3 meses.
+- **Estructura financiera sólida:** Razón corriente de 5,7 y endeudamiento de 20,4%.
+- **Crecimiento sostenible:** Capacidad de autofinanciación para expansión.
 
 ### Riesgos financieros y mitigación
 
@@ -406,12 +441,13 @@ Proyección ingresos vs Egresos - Año 1 (Millones COP)
 
 ### Recomendaciones financieras
 
-1. **Mantener reserva de efectivo:** Mínimo 3 meses de costos fijos ($105 millones)
-2. **Reinvertir utilidades:** 60% en desarrollo de producto y expansión, 40% en reservas
+1. **Mantener reserva de efectivo:** Mínimo 3 meses de costos fijos ($105 millones).
+2. **Reinvertir utilidades:** 60% en desarrollo de producto y expansión, 40% en reservas.
 3. **Monitorear KPIs financieros semanalmente:** 
    - CAC (Costo de Adquisición de Cliente)
    - LTV (Lifetime Value del Cliente)
    - Churn rate
    - Burn rate
-4. **Preparar ronda de inversión año 2:** Si se valida crecimiento acelerado, buscar $500M-$1.000M COP para expansión nacional
-5. **Optimizar estructura tributaria:** Evaluar beneficios fiscales para empresas de innovación tecnológica
+4. **Preparar ronda de inversión año 2:** Si se valida crecimiento acelerado, buscar $500M–$1.000M COP para expansión nacional.
+5. **Optimizar estructura tributaria:** Evaluar beneficios fiscales para empresas de innovación tecnológica.
+
