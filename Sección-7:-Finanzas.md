@@ -6,57 +6,62 @@
 
 | RUBROS | FUENTES | | TOTAL |
 |--------|---------|----------|-------|
-| | **Propio (equipo emprendedor)** | **Otras fuentes** | |
+|        | **Propio (equipo emprendedor)** | **Otras fuentes** | |
 | **PERSONAL** | | | |
-| Programador (3 meses) | $9.000.000 | - | $9.000.000 |
-| Diseñador de producto (3 meses) | $9.000.000 | - | $9.000.000 |
-| Analista (3 meses) | $7.500.000 | - | $7.500.000 |
-| Arquitecto de software (3 meses) | $10.500.000 | - | $10.500.000 |
-| Tester (3 meses) | $7.500.000 | - | $7.500.000 |
-| **Subtotal personal** | **$43.500.000** | **-** | **$43.500.000** |
+| Programador (3 meses)                     | $0          | $9.000.000  | $9.000.000 |
+| Diseñador de producto (3 meses)           | $0          | $9.000.000  | $9.000.000 |
+| Analista (3 meses)                        | $0          | $7.500.000  | $7.500.000 |
+| Arquitecto de software (3 meses)          | $0          | $10.500.000 | $10.500.000 |
+| Tester (3 meses)                          | $0          | $7.500.000  | $7.500.000 |
+| **Subtotal personal**                     | **$0**      | **$43.500.000** | **$43.500.000** |
 | **EQUIPOS** | | | |
-| Computadores (5 equipos) | - | $15.000.000 | $15.000.000 |
-| Licencias Microsoft/Google Workspace | $600.000 | - | $600.000 |
-| **Subtotal equipos** | **$600.000** | **$15.000.000** | **$15.600.000** |
+| Computadores (5 equipos)                  | $0          | $15.000.000 | $15.000.000 |
+| Licencias Microsoft/Google Workspace      | $0          | $600.000    | $600.000 |
+| **Subtotal equipos**                      | **$0**      | **$15.600.000** | **$15.600.000** |
 | **SOFTWARE** | | | |
-| Licencias de desarrollo (IDE, herramientas) | $1.200.000 | - | $1.200.000 |
-| Figma/Adobe para diseño | $800.000 | - | $800.000 |
-| Herramientas de gestión (Jira, GitHub) | $900.000 | - | $900.000 |
-| **Subtotal software** | **$2.900.000** | **-** | **$2.900.000** |
+| Licencias de desarrollo (IDE, herramientas) | $0        | $1.200.000  | $1.200.000 |
+| Figma/Adobe para diseño                   | $0          | $800.000    | $800.000 |
+| Herramientas de gestión (Jira, GitHub)    | $0          | $900.000    | $900.000 |
+| **Subtotal software**                     | **$0**      | **$2.900.000** | **$2.900.000** |
 | **MATERIALES** | | | |
-| Material de oficina y consumibles | $500.000 | - | $500.000 |
-| **Subtotal materiales** | **$500.000** | **-** | **$500.000** |
+| Material de oficina y consumibles         | $0          | $500.000    | $500.000 |
+| **Subtotal materiales**                   | **$0**      | **$500.000** | **$500.000** |
 | **SERVICIOS TÉCNICOS** | | | |
-| Servidor en la nube (AWS - 3 meses) | $450.000 | - | $450.000 |
-| Dominios y certificados SSL | $300.000 | - | $300.000 |
-| API WhatsApp Business (setup + 3 meses) | $1.500.000 | - | $1.500.000 |
-| API Twilio para llamadas (setup + 3 meses) | $1.800.000 | - | $1.800.000 |
-| Base de datos (PostgreSQL hosting - 3 meses) | $600.000 | - | $600.000 |
-| **Subtotal servicios técnicos** | **$4.650.000** | **-** | **$4.650.000** |
+| Servidor en la nube (AWS - 3 meses)       | $0          | $450.000    | $450.000 |
+| Dominios y certificados SSL               | $0          | $300.000    | $300.000 |
+| API WhatsApp Business (setup + 3 meses)   | $0          | $1.500.000  | $1.500.000 |
+| API Twilio para llamadas (setup + 3 meses)| $0          | $1.800.000  | $1.800.000 |
+| Base de datos (PostgreSQL hosting - 3 meses) | $0       | $600.000    | $600.000 |
+| **Subtotal servicios técnicos**           | **$0**      | **$4.650.000** | **$4.650.000** |
 | **SALIDAS DE CAMPO** | | | |
-| Visitas a IPS piloto (transporte, viáticos) | $2.000.000 | - | $2.000.000 |
-| Sesiones de levantamiento de requisitos | $1.500.000 | - | $1.500.000 |
-| **Subtotal salidas de campo** | **$3.500.000** | **-** | **$3.500.000** |
+| Visitas a IPS piloto (transporte, viáticos) | $0        | $2.000.000  | $2.000.000 |
+| Sesiones de levantamiento de requisitos   | $0          | $1.500.000  | $1.500.000 |
+| **Subtotal salidas de campo**             | **$0**      | **$3.500.000** | **$3.500.000** |
 | **MATERIAL BIBLIOGRÁFICO** | | | |
-| Suscripciones a journals de salud digital | $400.000 | - | $400.000 |
-| Libros y documentación técnica | $300.000 | - | $300.000 |
-| **Subtotal material bibliográfico** | **$700.000** | **-** | **$700.000** |
+| Suscripciones a journals de salud digital | $0          | $400.000    | $400.000 |
+| Libros y documentación técnica            | $0          | $300.000    | $300.000 |
+| **Subtotal material bibliográfico**       | **$0**      | **$700.000** | **$700.000** |
 | **PUBLICACIONES, PATENTES O REGISTRO** | | | |
-| Registro de marca InfoSalud | - | $800.000 | $800.000 |
-| Registro de software ante DNDA | - | $150.000 | $150.000 |
-| Asesoría legal (contratos, términos) | $2.000.000 | - | $2.000.000 |
-| **Subtotal registro** | **$2.000.000** | **$950.000** | **$2.950.000** |
+| Registro de marca InfoSalud              | $0          | $800.000    | $800.000 |
+| Registro de software ante DNDA           | $0          | $150.000    | $150.000 |
+| Asesoría legal (contratos, términos)     | $0          | $2.000.000  | $2.000.000 |
+| **Subtotal registro**                    | **$0**      | **$2.950.000** | **$2.950.000** |
 | **CAPACITACIÓN** | | | |
-| Capacitación inicial equipo IPS piloto | $3.000.000 | - | $3.000.000 |
-| Material didáctico y manuales | $800.000 | - | $800.000 |
-| **Subtotal capacitación** | **$3.800.000** | **-** | **$3.800.000** |
-| **CONTINGENCIA (10%)** | $6.215.000 | $1.595.000 | $7.810.000 |
-| **TOTAL GENERAL** | **$67.365.000** | **$17.545.000** | **$84.910.000** |
+| Capacitación inicial equipo IPS piloto   | $0          | $3.000.000  | $3.000.000 |
+| Material didáctico y manuales            | $0          | $800.000    | $800.000 |
+| **Subtotal capacitación**                | **$0**      | **$3.800.000** | **$3.800.000** |
+| **CONTINGENCIA (10%)**                   | $0          | $7.810.000  | $7.810.000 |
+| **TOTAL GENERAL**                        | **$0**      | **$84.910.000** | **$84.910.000** |
 
-**Resumen de fuentes:**
-- **Inversión propia (equipo emprendedor):** $67.365.000 COP (79,3%)
-- **Otras fuentes (préstamo/inversionista ángel):** $17.545.000 COP (20,7%)
-- **INVERSIÓN TOTAL PRE-OPERACIÓN:** $84.910.000 COP
+**Inversión propia (equipo emprendedor):** $0 COP (0%)
+
+**Inversores externos (préstamo / inversionista ángel):** $50.000.000 COP (58,9%)
+
+**Pagos anticipados IPS piloto (setup + primeras licencias):** $34.910.000 COP (41,1%)
+
+**INVERSIÓN TOTAL PRE-OPERACIÓN:** $84.910.000 COP
+
+> Esta estructura refleja que el equipo emprendedor aporta principalmente trabajo y conocimiento, mientras que el capital financiero inicial proviene de inversionistas y de una IPS pionera que cofinancia el desarrollo a través de pagos anticipados por el servicio.
 
 ---
 
@@ -202,9 +207,9 @@ Suposiciones:
 *(Las cifras de pacientes equivalentes consideran el momento de entrada de cada IPS y el uso combinado de paquetes básicos y premium durante el año.)*
 
 **Egresos totales año 1:**
-- Costos fijos (12 meses): $420.000.000
-- Costos variables totales: $75.360.000
-- **Total:** $495.360.000
+- Costos fijos (12 meses): $420.000.000  
+- Costos variables totales: $75.360.000  
+- **Total:** $495.360.000  
 
 **Utilidad neta año 1:** $449.640.000 (47,6% margen neto)
 
@@ -215,10 +220,10 @@ Suposiciones:
 ### Análisis de punto de equilibrio
 
 **Punto de equilibrio operativo mensual (en paquetes de 500 pacientes):**
-- Costos fijos mensuales: $35.000.000
-- Ingreso promedio por paquete/mes: $2.500.000
-- Costo variable promedio por paciente/mes: $240
-- Costo variable promedio por paquete/mes (500 pacientes): $240 × 500 = **$120.000**
+- Costos fijos mensuales: $35.000.000  
+- Ingreso promedio por paquete/mes: $2.500.000  
+- Costo variable promedio por paciente/mes: $240  
+- Costo variable promedio por paquete/mes (500 pacientes): $240 × 500 = **$120.000**  
 - **Margen de contribución por paquete:** $2.500.000 – $120.000 = **$2.380.000/paquete/mes**
 
 **Fórmula:**  
@@ -254,12 +259,12 @@ Proyección ingresos vs Egresos - Año 1 (Millones COP)
 ```
 
 **Balance acumulado año 1:**
-- Inversión inicial (pre-operación): -$84.910.000
-- Utilidad operativa año 1: +$449.640.000
-- **Balance final año 1:** +$364.730.000
+- Inversión inicial (pre-operación): -$84.910.000  
+- Utilidad operativa año 1: +$449.640.000  
+- **Balance final año 1:** +$364.730.000  
 
 **ROI (Retorno de Inversión) año 1:** 429,5%  
-- Cálculo: ($449.640.000 / $84.910.000) × 100
+- Cálculo: ($449.640.000 / $84.910.000) × 100  
 
 ### Proyección trianual resumida
 
@@ -270,10 +275,10 @@ Proyección ingresos vs Egresos - Año 1 (Millones COP)
 | **3** | 30 | 105.000 | $4.515.000.000 | $1.932.000.000 | $2.583.000.000 | 57,2% |
 
 **Supuestos proyección años 2-3:**
-- Crecimiento de 150% en clientes año 2, 100% año 3
-- Economías de escala reducen costos variables 10% anual
-- Costos fijos crecen 20% anual por expansión de equipo
-- Precio promedio se mantiene estable con ajuste inflación
+- Crecimiento de 150% en clientes año 2, 100% año 3  
+- Economías de escala reducen costos variables 10% anual  
+- Costos fijos crecen 20% anual por expansión de equipo  
+- Precio promedio se mantiene estable con ajuste inflación  
 
 ---
 
@@ -311,16 +316,16 @@ Proyección ingresos vs Egresos - Año 1 (Millones COP)
 | **Total pasivos no corrientes** | **$17.545.000** |
 | **TOTAL PASIVOS** | **$103.495.000** |
 | **Patrimonio** | |
-| Capital social | $67.365.000 |
+| Capital social (aporte inversionistas) | $67.365.000 |
 | Utilidad del ejercicio | $336.250.000 |
 | **Total patrimonio** | **$403.615.000** |
 | **TOTAL PASIVO + PATRIMONIO** | **$507.110.000** |
 
 **Indicadores financieros:**
-- **Razón corriente:** 5,7 (Activos corrientes / Pasivos corrientes)
-- **Nivel de endeudamiento:** 20,4% (Pasivos totales / Activos totales)
-- **ROE (Return on Equity):** 83,3% (Utilidad neta / Patrimonio)
-- **Estructura financiera:** Muy saludable, con amplia liquidez y bajo endeudamiento
+- **Razón corriente:** 5,7 (Activos corrientes / Pasivos corrientes)  
+- **Nivel de endeudamiento:** 20,4% (Pasivos totales / Activos totales)  
+- **ROE (Return on Equity):** 83,3% (Utilidad neta / Patrimonio)  
+- **Estructura financiera:** Muy saludable, con amplia liquidez y bajo endeudamiento  
 
 ---
 
@@ -401,10 +406,10 @@ Proyección ingresos vs Egresos - Año 1 (Millones COP)
 | **Saldo final** | -$83.920.000 | $49.970.000 | $186.080.000 | $344.440.000 | $344.440.000 |
 
 **Notas:**
-- Saldo inicial negativo Q1 por inversión pre-operación
-- Recuperación de inversión en Q2
-- Flujo de caja positivo sostenido desde Q2
-- Saldo final considera efectivo disponible antes de distribución de utilidades
+- Saldo inicial negativo Q1 por inversión pre-operación (cubierta por inversionistas + IPS piloto).  
+- Recuperación de inversión en Q2.  
+- Flujo de caja positivo sostenido desde Q2.  
+- Saldo final considera efectivo disponible antes de distribución de utilidades.
 
 ---
 
@@ -414,20 +419,20 @@ Proyección ingresos vs Egresos - Año 1 (Millones COP)
 
 **InfoSalud demuestra alta viabilidad económica:**
 
-1. **Punto de equilibrio temprano:** Se alcanza en el mes 3 con ~15 paquetes de 500 pacientes (≈ 7.500 pacientes, ~2 IPS medianas).
-2. **Márgenes saludables:** 47,6% margen bruto, 27,4% margen neto en año 1.
-3. **ROI excepcional:** 429,5% de retorno en el primer año.
-4. **Flujo de caja positivo:** Desde el trimestre 2, garantizando liquidez operativa.
-5. **Baja dependencia de financiación:** 79,3% capital propio, 20,7% financiación externa.
+1. **Punto de equilibrio temprano:** Se alcanza en el mes 3 con ~15 paquetes de 500 pacientes (≈ 7.500 pacientes, ~2 IPS medianas).  
+2. **Márgenes saludables:** 47,6% margen bruto, 27,4% margen neto en año 1.  
+3. **ROI excepcional:** 429,5% de retorno en el primer año.  
+4. **Flujo de caja positivo:** Desde el trimestre 2, garantizando liquidez operativa.  
+5. **Estructura de financiación inicial:** 0% capital propio y 100% recursos externos (inversionistas + pagos anticipados de la IPS piloto). El equipo emprendedor aporta principalmente trabajo y conocimiento, mientras que el capital financiero proviene de terceros.  
 6. **Escalabilidad:** Los márgenes mejoran con el crecimiento (economías de escala).
 
 ### Principales fortalezas financieras
 
-- **Modelo SaaS recurrente por paquetes:** Ingresos predecibles y escalables, empaquetados en bloques de 500 pacientes crónicos.
-- **Bajos costos variables:** Solo 8% de los ingresos, alta escalabilidad.
-- **Rápida recuperación de inversión:** Menos de 3 meses.
-- **Estructura financiera sólida:** Razón corriente de 5,7 y endeudamiento de 20,4%.
-- **Crecimiento sostenible:** Capacidad de autofinanciación para expansión.
+- **Modelo SaaS recurrente por paquetes:** Ingresos predecibles y escalables, empaquetados en bloques de 500 pacientes crónicos.  
+- **Bajos costos variables:** Solo 8% de los ingresos, alta escalabilidad.  
+- **Rápida recuperación de inversión:** Menos de 3 meses.  
+- **Estructura financiera sólida:** Razón corriente de 5,7 y endeudamiento de 20,4%.  
+- **Crecimiento sostenible:** Capacidad de autofinanciación para expansión.  
 
 ### Riesgos financieros y mitigación
 
@@ -441,13 +446,12 @@ Proyección ingresos vs Egresos - Año 1 (Millones COP)
 
 ### Recomendaciones financieras
 
-1. **Mantener reserva de efectivo:** Mínimo 3 meses de costos fijos ($105 millones).
-2. **Reinvertir utilidades:** 60% en desarrollo de producto y expansión, 40% en reservas.
-3. **Monitorear KPIs financieros semanalmente:** 
-   - CAC (Costo de Adquisición de Cliente)
-   - LTV (Lifetime Value del Cliente)
-   - Churn rate
-   - Burn rate
-4. **Preparar ronda de inversión año 2:** Si se valida crecimiento acelerado, buscar $500M–$1.000M COP para expansión nacional.
-5. **Optimizar estructura tributaria:** Evaluar beneficios fiscales para empresas de innovación tecnológica.
-
+1. **Mantener reserva de efectivo:** Mínimo 3 meses de costos fijos ($105 millones).  
+2. **Reinvertir utilidades:** 60% en desarrollo de producto y expansión, 40% en reservas.  
+3. **Monitorear KPIs financieros semanalmente:**  
+   - CAC (Costo de Adquisición de Cliente)  
+   - LTV (Lifetime Value del Cliente)  
+   - Churn rate  
+   - Burn rate  
+4. **Preparar ronda de inversión año 2:** Si se valida crecimiento acelerado, buscar $500M–$1.000M COP para expansión nacional.  
+5. **Optimizar estructura tributaria:** Evaluar beneficios fiscales para empresas de innovación tecnológica.  
