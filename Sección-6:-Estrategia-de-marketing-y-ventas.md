@@ -169,41 +169,65 @@
 ### Modelo de suscripción (SaaS)
 
 **Precio base:**
-- $80.000 COP por paciente crónico/año
-- Incluye: recordatorios ilimitados, panel médico, alertas automáticas, soporte técnico
 
-**Escalonamiento por volumen:**
-- 0-500 pacientes: $80.000/paciente/año
-- 501-2.000 pacientes: $70.000/paciente/año
-- 2.001-5.000 pacientes: $60.000/paciente/año
-- +5.000 pacientes: $50.000/paciente/año (negociación personalizada)
+### Precio base por paquete
 
-**Ejemplo IPS con 3.000 pacientes crónicos:**
-- Primeros 500: 500 × $80.000 = $40.000.000
-- Siguientes 1.500: 1.500 × $70.000 = $105.000.000
-- Últimos 1.000: 1.000 × $60.000 = $60.000.000
-- **Total anual:** $205.000.000 COP (~$17.100.000 COP mensuales)
+**Precio base:**
+- $40.000.000 COP por paquete básico de 500 pacientes (tramo 0–500).
+- Incluye: recordatorios ilimitados, panel médico para el equipo de salud, alertas automáticas, soporte técnico.
+
+Este precio es consistente con la tarifa del primer tramo del esquema de escalonamiento (80.000/paciente/año × 500 pacientes).
+
+### Escalonamiento por volumen
+
+Para reflejar economías de escala y hacer el modelo atractivo para IPS con mayor volumen de pacientes crónicos, se define una tarifa **decreciente por paciente** según el tamaño total de la cohorte:
+
+- **0–500 pacientes:** $80.000/paciente/año  
+- **501–2.000 pacientes:** $70.000/paciente/año  
+- **2.001–5.000 pacientes:** $60.000/paciente/año  
+- **Más de 5.000 pacientes:** $50.000/paciente/año (negociación personalizada según complejidad, sedes y requerimientos de integración).
+
+### Ejemplo: IPS con 3.000 pacientes crónicos
+
+Supongamos una IPS que quiere incluir a sus 3.000 pacientes crónicos en InfoSalud:
+
+- Primeros 500 pacientes (tramo 0–500):  
+  500 × $80.000 = **$40.000.000**
+- Siguientes 1.500 pacientes (tramo 501–2.000):  
+  1.500 × $70.000 = **$105.000.000**
+- Últimos 1.000 pacientes (tramo 2.001–3.000, dentro del tramo 2.001–5.000):  
+  1.000 × $60.000 = **$60.000.000**
+
+**Total anual:**  
+$40.000.000 + $105.000.000 + $60.000.000 = **$205.000.000 COP/año**  
+≈ **$17.100.000 COP mensuales**
+
+Este ejemplo muestra cómo el costo promedio por paciente **disminuye** a medida que la IPS incorpora más pacientes crónicos a la plataforma.
 
 ### Servicios adicionales
 
 **Módulos Premium (opcionales):**
-- Analítica predictiva y estratificación de riesgo: +$15.000/paciente/año
-- Integración con telemedicina: +$10.000/paciente/año
-- Reportes personalizados y dashboards avanzados: +$5.000.000 COP/año (fijo por IPS)
+- Analítica predictiva y estratificación de riesgo: **+$15.000/paciente/año**
+- Integración con telemedicina: **+$10.000/paciente/año**
+- Reportes personalizados y dashboards avanzados: **+$5.000.000 COP/año** (fijo por IPS)
+
+Estos módulos permiten a la IPS pasar de un uso básico (recordatorios y seguimiento estándar) a un modelo de **gestión avanzada del riesgo** en pacientes crónicos.
 
 **Servicios de consultoría:**
-- Capacitación avanzada: $2.000.000 COP por sesión
-- Soporte dedicado 24/7: $3.000.000 COP/mes
+- Capacitación avanzada: **$2.000.000 COP por sesión**
+- Soporte dedicado 24/7: **$3.000.000 COP/mes**
 
-### Estrategia de penetración
+### Estrategia de penetración comercial
+
+Para facilitar la adopción inicial y reducir la barrera de entrada, se propone:
 
 **Descuentos de lanzamiento (primer año):**
-- Early adopters (primeras 5 IPS): 30% descuento primer año
-- Contratos anuales: 15% descuento vs. pago mensual
-- Referidos: 20% descuento en primer año
+- **Early adopters (primeras 5 IPS):** 30% de descuento el primer año.
+- **Contratos anuales prepago:** 15% de descuento frente al pago mes a mes.
+- **Programa de referidos:** 20% de descuento en el primer año para la IPS referida (y/o beneficio en renovación para la IPS que refiere).
 
 **Garantía de resultados:**
-- Si en 6 meses no se reduce la inasistencia en al menos 25%, devolución del 50% de la inversión
+- Si en 6 meses **no se reduce la inasistencia** (no-show a controles de pacientes crónicos) en al menos **25%**, se devuelve el **50% de la inversión en licenciamiento** correspondiente a ese periodo.
 
 ---
 
