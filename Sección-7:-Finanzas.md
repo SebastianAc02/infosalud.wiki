@@ -240,7 +240,7 @@ Dado que se inicia el año 1 con **7.000 pacientes**, el punto de equilibrio ope
 
 ### Gráfica de proyección financiera
 
-
+```text
 Proyección ingresos vs Egresos - Año 1 (Millones COP)
 
 160 |                                                  ████ Ingresos
