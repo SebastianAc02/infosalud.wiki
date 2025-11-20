@@ -240,7 +240,7 @@ Dado que se inicia el año 1 con **7.000 pacientes**, el punto de equilibrio ope
 
 ### Gráfica de proyección financiera
 
-```text
+
 Proyección ingresos vs Egresos - Año 1 (Millones COP)
 
 160 |                                                  ████ Ingresos
@@ -254,7 +254,7 @@ Proyección ingresos vs Egresos - Año 1 (Millones COP)
   0 |████ ↓
 +----+----+----+----+----+----+----+----+----+----+----+----+
  1   2   3   4   5   6   7   8   9   10  11  12  Meses
-```text
+
 ### Balance acumulado año 1 (operativo)
 
 - **Inversión inicial (pre-operación):** -$84.910.000  
