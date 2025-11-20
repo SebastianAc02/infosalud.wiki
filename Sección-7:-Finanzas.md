@@ -145,8 +145,8 @@ InfoSalud comercializa el servicio principalmente **por paquetes de pacientes cr
 
 Suposiciones:
 
-- Precio básico equivalente a **$72.000/paciente/año**  
-- Precio premium equivalente a **$102.000/paciente/año**  
+- Precio básico equivalente a **$72.000/paciente/año**
+- Precio premium equivalente a **$102.000/paciente/año**
 - Un **paquete = 500 pacientes crónicos activos**
 
 | Escenario (tamaño referencial)     | Pacientes crónicos | Paquetes (500 c/u) | Ingreso anual Básico | Ingreso mensual Básico | Ingreso anual Premium | Ingreso mensual Premium |
@@ -162,11 +162,11 @@ Suposiciones:
 ### Proyección del primer año de operación
 
 **Supuestos:**
-- Inicio con IPS piloto: 7.000 pacientes (mes 1)  
-- Adquisición progresiva de nuevas IPS  
-- Promedio de 3.500 pacientes por IPS nueva  
-- Combinación de planes básico/premium que genera un precio promedio cercano a $6.000/paciente/mes (≈ $72.000/año)  
-- Tasa de retención: 95%  
+- Inicio con IPS piloto: 7.000 pacientes (mes 1)
+- Adquisición progresiva de nuevas IPS
+- Promedio de 3.500 pacientes por IPS nueva
+- Combinación de planes básico/premium que genera un precio promedio cercano a $6.000/paciente/mes (≈ $72.000/año)
+- Tasa de retención: 95%
 
 | Mes | IPS activas | Pacientes totales | Ingresos mensuales | Costos fijos | Costos variables | Egresos totales | Balance mensual | Balance acumulado |
 |-----|-------------|-------------------|--------------------|--------------|------------------|-----------------|-----------------|-------------------|
@@ -185,31 +185,31 @@ Suposiciones:
 | **TOTAL AÑO 1** | **6** | **24.500** | **$1.134.000.000** | **$420.000.000** | **$75.360.000** | **$495.360.000** | **$638.640.000** | **$638.640.000** |
 
 **Notas de la proyección:**
-- **Ingresos mensuales:** se modelan como  
-  - *(Número de paquetes × $3.000.000/paquete/mes)*, donde cada paquete agrupa 500 pacientes,  
+- **Ingresos mensuales:** se modelan como
+  - *(Número de paquetes × $3.000.000/paquete/mes)*, donde cada paquete agrupa 500 pacientes,
   - lo cual es equivalente a *(Pacientes × $6.000/paciente/mes)* (≈ $72.000/paciente/año) en promedio.
 - **Costos variables:** Incluyen setup inicial en meses de nueva IPS + costos recurrentes por paciente ($240/paciente/mes).
 - **Meses de setup:** 1, 3, 5, 7, 9, 11 (implementación de nueva IPS).
-- **Margen bruto año 1:** 56,3% ($638.640.000 / $1.134.000.000).  
+- **Margen bruto año 1:** 56,3% ($638.640.000 / $1.134.000.000).
 
 ### Detalle de ingresos y egresos anuales
 
 **Ingresos totales año 1 (ajustados al nuevo precio):**
-- Suscripciones básicas: $705.600.000  
-- Suscripciones premium: $249.900.000  
-- Setup e implementación (6 IPS): $36.000.000  
-- Capacitaciones adicionales: $14.400.000  
-- Servicios de consultoría: $128.100.000  
-- **Total:** $1.134.000.000  
+- Suscripciones básicas: $705.600.000
+- Suscripciones premium: $249.900.000
+- Setup e implementación (6 IPS): $36.000.000
+- Capacitaciones adicionales: $14.400.000
+- Servicios de consultoría: $128.100.000
+- **Total:** $1.134.000.000
 
 *(Los valores de suscripciones básicas y premium se ajustan al nuevo rango de precios por paciente/paquete y a la combinación esperada de productos.)*
 
 **Egresos totales año 1:**
-- Costos fijos (12 meses): $420.000.000  
-- Costos variables totales: $75.360.000  
-- **Total:** $495.360.000  
+- Costos fijos (12 meses): $420.000.000
+- Costos variables totales: $75.360.000
+- **Total:** $495.360.000
 
-**Utilidad bruta año 1:**  
+**Utilidad bruta año 1:**
 $1.134.000.000 – $495.360.000 = **$638.640.000**
 
 ---
@@ -219,28 +219,28 @@ $1.134.000.000 – $495.360.000 = **$638.640.000**
 ### Análisis de punto de equilibrio
 
 **Punto de equilibrio operativo mensual (en paquetes de 500 pacientes):**
-- Costos fijos mensuales: $35.000.000  
-- Ingreso promedio por paquete/mes (nuevo precio): $3.000.000  
-- Costo variable promedio por paciente/mes: $240  
-- Costo variable promedio por paquete/mes (500 pacientes): $240 × 500 = **$120.000**  
-- **Margen de contribución por paquete:**  
+- Costos fijos mensuales: $35.000.000
+- Ingreso promedio por paquete/mes (nuevo precio): $3.000.000
+- Costo variable promedio por paciente/mes: $240
+- Costo variable promedio por paquete/mes (500 pacientes): $240 × 500 = **$120.000**
+- **Margen de contribución por paquete:**
   $3.000.000 – $120.000 = **$2.880.000/paquete/mes**
 
-**Fórmula:**  
-Punto de equilibrio (paquetes) = Costos fijos / Margen de contribución por paquete  
+**Fórmula:**
+Punto de equilibrio (paquetes) = Costos fijos / Margen de contribución por paquete
 
-**Cálculo:**  
-$35.000.000 / $2.880.000 ≈ **12,2 paquetes**  
+**Cálculo:**
+$35.000.000 / $2.880.000 ≈ **12,2 paquetes**
 
-**Equivalente en pacientes:**  
+**Equivalente en pacientes:**
 12,2 paquetes × 500 ≈ **6.000–6.500 pacientes crónicos**.
 
-**Interpretación:** InfoSalud alcanza el punto de equilibrio operativo con aproximadamente **12–13 paquetes de 500 pacientes**, es decir, alrededor de **6.000–6.500 pacientes bajo seguimiento**, lo que equivale a poco menos de **2 IPS medianas**.  
+**Interpretación:** InfoSalud alcanza el punto de equilibrio operativo con aproximadamente **12–13 paquetes de 500 pacientes**, es decir, alrededor de **6.000–6.500 pacientes bajo seguimiento**, lo que equivale a poco menos de **2 IPS medianas**.
 Dado que se inicia el año 1 con **7.000 pacientes**, el punto de equilibrio operativo se cubre desde el **primer mes de operación**.
 
 ### Gráfica de proyección financiera
 
-```text
+```txt
 Proyección ingresos vs Egresos - Año 1 (Millones COP)
 
 160 |                                                  ████ Ingresos
@@ -254,15 +254,16 @@ Proyección ingresos vs Egresos - Año 1 (Millones COP)
   0 |████ ↓
 +----+----+----+----+----+----+----+----+----+----+----+----+
  1   2   3   4   5   6   7   8   9   10  11  12  Meses
+```
 
 ### Balance acumulado año 1 (operativo)
 
-- **Inversión inicial (pre-operación):** -$84.910.000  
-- **Utilidad operativa año 1 (suma de balances mensuales):** +$638.640.000  
-- **Balance final año 1:** +$553.730.000  
+- **Inversión inicial (pre-operación):** -$84.910.000
+- **Utilidad operativa año 1 (suma de balances mensuales):** +$638.640.000
+- **Balance final año 1:** +$553.730.000
 
-**ROI (Retorno de Inversión) año 1:** ≈ 752,1%  
-- Cálculo: ($638.640.000 / $84.910.000) × 100  
+**ROI (Retorno de Inversión) año 1:** ≈ 752,1%
+- Cálculo: ($638.640.000 / $84.910.000) × 100
 
 ---
 
@@ -277,11 +278,10 @@ Proyección ingresos vs Egresos - Año 1 (Millones COP)
 \*En esta tabla “utilidad neta” y “margen neto” se entienden como **ingresos – egresos operativos (sin impuestos)**, para mostrar la tendencia de mejora en márgenes conforme se aprovechan **economías de escala**.
 
 **Supuestos proyección años 2-3:**
-
-- Crecimiento de 150% en clientes año 2, 100% año 3.  
-- Economías de escala reducen costos variables 10% anual (incorporado en los egresos).  
-- Costos fijos crecen 20% anual por expansión de equipo.  
-- Precio promedio por paciente se mantiene estable en términos reales (ajustado por inflación).  
+- Crecimiento de 150% en clientes año 2, 100% año 3.
+- Economías de escala reducen costos variables 10% anual (incorporado en los egresos).
+- Costos fijos crecen 20% anual por expansión de equipo.
+- Precio promedio por paciente se mantiene estable en términos reales (ajustado por inflación).
 
 ---
 
@@ -325,10 +325,9 @@ Proyección ingresos vs Egresos - Año 1 (Millones COP)
 | **TOTAL PASIVO + PATRIMONIO**  | **$507.110.000** |
 
 **Indicadores financieros:**
-
-- **Razón corriente:** 5,7 (Activos corrientes / Pasivos corrientes).  
-- **Nivel de endeudamiento:** 20,4% (Pasivos totales / Activos totales).  
-- **ROE (Return on Equity):** 83,3% (Utilidad / Patrimonio).  
+- **Razón corriente:** 5,7 (Activos corrientes / Pasivos corrientes).
+- **Nivel de endeudamiento:** 20,4% (Pasivos totales / Activos totales).
+- **ROE (Return on Equity):** 83,3% (Utilidad / Patrimonio).
 
 ---
 
@@ -409,10 +408,9 @@ Proyección ingresos vs Egresos - Año 1 (Millones COP)
 | **Saldo final**          | -$83.920.000 | $49.970.000  | $186.080.000 | $344.440.000 | $344.440.000  |
 
 **Notas:**
-
-- Saldo inicial negativo en Q1 por la inversión pre-operación (cubierta por inversionistas + IPS piloto).  
-- Recuperación de la inversión en Q2.  
-- Flujo de caja positivo sostenido desde Q2.  
+- Saldo inicial negativo en Q1 por la inversión pre-operación (cubierta por inversionistas + IPS piloto).
+- Recuperación de la inversión en Q2.
+- Flujo de caja positivo sostenido desde Q2.
 - Saldo final considera efectivo disponible antes de distribución de utilidades.
 
 ---
@@ -423,20 +421,20 @@ Proyección ingresos vs Egresos - Año 1 (Millones COP)
 
 Con el ajuste de precios para reflejar mejor el costo de sostener la **base de datos en la nube** y la infraestructura de datos:
 
-- **Punto de equilibrio temprano:** se alcanza desde el **mes 1**, con ~12–13 paquetes de 500 pacientes (≈ 6.000–6.500 pacientes).  
-- **Márgenes saludables:** 56,3% de margen bruto y 33,7% de margen neto en el año 1.  
-- **ROI muy alto:** ≈ 752,1% de retorno sobre la inversión inicial en el primer año (en términos operativos).  
-- **Flujo de caja positivo:** desde el segundo trimestre, garantizando liquidez operativa.  
-- **Estructura de financiación inicial:** 0% capital propio y 100% recursos externos (inversionistas + pagos anticipados de la IPS piloto).  
-- **Escalabilidad:** los márgenes mejoran con el crecimiento gracias a economías de escala, especialmente en tecnología (base de datos, APIs, infraestructura).  
+- **Punto de equilibrio temprano:** se alcanza desde el **mes 1**, con ~12–13 paquetes de 500 pacientes (≈ 6.000–6.500 pacientes).
+- **Márgenes saludables:** 56,3% de margen bruto y 33,7% de margen neto en el año 1.
+- **ROI muy alto:** ≈ 752,1% de retorno sobre la inversión inicial en el primer año (en términos operativos).
+- **Flujo de caja positivo:** desde el segundo trimestre, garantizando liquidez operativa.
+- **Estructura de financiación inicial:** 0% capital propio y 100% recursos externos (inversionistas + pagos anticipados de la IPS piloto).
+- **Escalabilidad:** los márgenes mejoran con el crecimiento gracias a economías de escala, especialmente en tecnología (base de datos, APIs, infraestructura).
 
 ### Principales fortalezas financieras
 
-- **Modelo SaaS recurrente por paquetes:** ingresos predecibles y escalables, empaquetados en bloques de 500 pacientes crónicos.  
-- **Bajos costos variables:** ≈ 6,6% de los ingresos, lo que permite absorber bien los costos de la base de datos y la infraestructura en la nube.  
-- **Rápida recuperación de inversión:** menos de un año considerando la inversión pre-operación, y punto de equilibrio operativo desde el mes 1.  
-- **Estructura financiera sólida:** buena liquidez y bajo endeudamiento.  
-- **Crecimiento sostenible:** capacidad de autofinanciación para expansión nacional si se cumplen las proyecciones de clientes.  
+- **Modelo SaaS recurrente por paquetes:** ingresos predecibles y escalables, empaquetados en bloques de 500 pacientes crónicos.
+- **Bajos costos variables:** ≈ 6,6% de los ingresos, lo que permite absorber bien los costos de la base de datos y la infraestructura en la nube.
+- **Rápida recuperación de inversión:** menos de un año considerando la inversión pre-operación, y punto de equilibrio operativo desde el mes 1.
+- **Estructura financiera sólida:** buena liquidez y bajo endeudamiento.
+- **Crecimiento sostenible:** capacidad de autofinanciación para expansión nacional si se cumplen las proyecciones de clientes.
 
 ### Riesgos financieros y mitigación
 
@@ -450,12 +448,12 @@ Con el ajuste de precios para reflejar mejor el costo de sostener la **base de d
 
 ### Recomendaciones financieras
 
-1. **Mantener una reserva de efectivo** de mínimo 3 meses de costos fijos (~$105 millones).  
-2. **Reinvertir utilidades:** ~60% en desarrollo de producto y expansión comercial, 40% en reservas de liquidez.  
-3. **Monitorear KPIs financieros clave:**  
-   - CAC (Costo de Adquisición de Cliente)  
-   - LTV (Lifetime Value del Cliente)  
-   - Churn rate  
-   - Burn rate  
-4. **Preparar ronda de inversión en año 2:** si se valida el crecimiento acelerado, considerar una ronda de $500M–$1.000M COP para expansión nacional y fortalecimiento de infraestructura de datos.  
+1. **Mantener una reserva de efectivo** de mínimo 3 meses de costos fijos (~$105 millones).
+2. **Reinvertir utilidades:** ~60% en desarrollo de producto y expansión comercial, 40% en reservas de liquidez.
+3. **Monitorear KPIs financieros clave:**
+   - CAC (Costo de Adquisición de Cliente)
+   - LTV (Lifetime Value del Cliente)
+   - Churn rate
+   - Burn rate
+4. **Preparar ronda de inversión en año 2:** si se valida el crecimiento acelerado, considerar una ronda de $500M–$1.000M COP para expansión nacional y fortalecimiento de infraestructura de datos.
 5. **Optimizar la estructura tributaria:** evaluar beneficios fiscales para empresas de innovación y salud digital en Colombia.
